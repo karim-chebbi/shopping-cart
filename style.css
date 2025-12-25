@@ -1,0 +1,20 @@
+.fa-circle-minus, .fa-circle-plus{
+    font-size: 24px;
+}
+
+.quantity{
+    font-size: 28px;
+}
+
+i{
+    cursor: pointer;
+}
+.fa-trash-can, .fa-heart{
+    font-size: 28px;
+}
+
+.card-img-top{
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+}
